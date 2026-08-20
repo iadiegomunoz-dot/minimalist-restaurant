@@ -17,7 +17,7 @@ export const menuData: MenuItem[] = [
     category: 'barra_fria',
     price: '$12.990',
     description: 'Nuestra pesca del día más fresca, marinada en limón.',
-    image: '/src/assets/images/ceviche_clasico_1787257563207.jpg',
+    image: '/images/ceviche_clasico_1787257563207.jpg',
   },
   {
     id: 'bf2',
@@ -25,7 +25,7 @@ export const menuData: MenuItem[] = [
     category: 'barra_fria',
     price: '$16.900',
     description: 'El clásico ceviche peruano con el toque urbano y crujiente.',
-    image: '/src/assets/images/ceviche_carretilla_1787257427811.jpg',
+    image: '/images/ceviche_carretilla_1787257427811.jpg',
   },
   {
     id: 'bf3',
@@ -33,7 +33,7 @@ export const menuData: MenuItem[] = [
     category: 'barra_fria',
     price: '$12.990',
     description: 'Copa revitalizante con el jugo concentrado de nuestro ceviche.',
-    image: '/src/assets/images/leche_de_tigre_1787257440227.jpg',
+    image: '/images/leche_de_tigre_1787257440227.jpg',
   },
   {
     id: 'bf4',
@@ -41,7 +41,7 @@ export const menuData: MenuItem[] = [
     category: 'barra_fria',
     price: '$9.990',
     description: 'Finos cortes de pescado bañados en crema de ají amarillo.',
-    image: '/src/assets/images/ceviche_clasico_1787257563207.jpg',
+    image: '/images/ceviche_clasico_1787257563207.jpg',
   },
   {
     id: 'bf5',
@@ -49,7 +49,7 @@ export const menuData: MenuItem[] = [
     category: 'barra_fria',
     price: '$18.990',
     description: 'Finas láminas de pulpo bañadas en suave crema de aceitunas botija.',
-    image: '/src/assets/images/pulpo_al_olivo_1787257450693.jpg',
+    image: '/images/pulpo_al_olivo_1787257450693.jpg',
   },
   
   // ENTRADAS
@@ -59,7 +59,7 @@ export const menuData: MenuItem[] = [
     category: 'entradas',
     price: '$5.500',
     description: 'Masa crujiente rellena de abundante queso fundido.',
-    image: '/src/assets/images/empanada_mariscos_1787257574625.jpg',
+    image: '/images/empanada_mariscos_1787257574625.jpg',
   },
   {
     id: 'ent2',
@@ -67,7 +67,7 @@ export const menuData: MenuItem[] = [
     category: 'entradas',
     price: '$5.500',
     description: 'Camarones salteados con queso derretido en masa crujiente.',
-    image: '/src/assets/images/empanada_mariscos_1787257574625.jpg',
+    image: '/images/empanada_mariscos_1787257574625.jpg',
   },
   {
     id: 'ent3',
@@ -75,7 +75,7 @@ export const menuData: MenuItem[] = [
     category: 'entradas',
     price: '$5.500',
     description: 'Selección de mariscos chilenos en una empanada dorada.',
-    image: '/src/assets/images/empanada_mariscos_1787257574625.jpg',
+    image: '/images/empanada_mariscos_1787257574625.jpg',
   },
   {
     id: 'ent4',
@@ -83,7 +83,7 @@ export const menuData: MenuItem[] = [
     category: 'entradas',
     price: '$5.990',
     description: 'Carne pura de jaiba con queso mantecoso.',
-    image: '/src/assets/images/empanada_mariscos_1787257574625.jpg',
+    image: '/images/empanada_mariscos_1787257574625.jpg',
   },
   {
     id: 'ent5',
@@ -91,7 +91,7 @@ export const menuData: MenuItem[] = [
     category: 'entradas',
     price: '$16.990',
     description: 'Machas frescas gratinadas con queso parmesano y vino blanco.',
-    image: '/src/assets/images/machas_parmesana_1787257459489.jpg',
+    image: '/images/machas_parmesana_1787257459489.jpg',
   },
   {
     id: 'ent6',
@@ -99,7 +99,7 @@ export const menuData: MenuItem[] = [
     category: 'entradas',
     price: '$11.990',
     description: 'Almejas frescas cubiertas con sarza criolla peruana.',
-    image: '/src/assets/images/machas_parmesana_1787257459489.jpg',
+    image: '/images/machas_parmesana_1787257459489.jpg',
   },
   {
     id: 'ent7',
@@ -107,7 +107,7 @@ export const menuData: MenuItem[] = [
     category: 'entradas',
     price: '$10.990',
     description: 'Camarones salteados en oliva, ajo y ají cacho de cabra.',
-    image: '/src/assets/images/camarones_pil_pil_1787257584174.jpg',
+    image: '/images/camarones_pil_pil_1787257584174.jpg',
   },
 
   // FONDOS
@@ -117,7 +117,7 @@ export const menuData: MenuItem[] = [
     category: 'fondos',
     price: '$14.990',
     description: 'Clásica sopa chilena a base de congrio dorado.',
-    image: '/src/assets/images/caldillo_congrio_1787257468385.jpg',
+    image: '/images/caldillo_congrio_1787257468385.jpg',
   },
   {
     id: 'fon2',
@@ -125,7 +125,7 @@ export const menuData: MenuItem[] = [
     category: 'fondos',
     price: '$12.990',
     description: 'Sopa chilena a base de mariscos, vino blanco y condimentos locales.',
-    image: '/src/assets/images/paila_marina_1787257535425.jpg',
+    image: '/images/paila_marina_1787257535425.jpg',
   },
   {
     id: 'fon3',
@@ -133,7 +133,7 @@ export const menuData: MenuItem[] = [
     category: 'fondos',
     price: '$12.990',
     description: 'Clásico pastel marino chileno, con jaiba, gratinado con queso.',
-    image: '/src/assets/images/pastel_de_jaiba_1787257478675.jpg',
+    image: '/images/pastel_de_jaiba_1787257478675.jpg',
   },
   {
     id: 'fon4',
@@ -141,7 +141,7 @@ export const menuData: MenuItem[] = [
     category: 'fondos',
     price: '$21.990',
     description: 'Filete de pescado empanizado con chicharrón de mariscos, papas, salsa criolla y tártara.',
-    image: '/src/assets/images/jalea_pichilemina_1787257489087.jpg',
+    image: '/images/jalea_pichilemina_1787257489087.jpg',
   },
   {
     id: 'fon5',
@@ -149,7 +149,7 @@ export const menuData: MenuItem[] = [
     category: 'fondos',
     price: '$14.990',
     description: 'Arroz al wok con mariscos salteados y flambeados en vino blanco, ajíes y especies peruanas.',
-    image: '/src/assets/images/arroz_mariscos_1787257554536.jpg',
+    image: '/images/arroz_mariscos_1787257554536.jpg',
   },
   {
     id: 'fon6',
@@ -157,7 +157,7 @@ export const menuData: MenuItem[] = [
     category: 'fondos',
     price: '$18.990',
     description: 'Fettuccine en salsa huancaina, con pescado saltado.',
-    image: '/src/assets/images/pescado_macho_1787257498158.jpg',
+    image: '/images/pescado_macho_1787257498158.jpg',
   },
   {
     id: 'fon7',
@@ -165,7 +165,7 @@ export const menuData: MenuItem[] = [
     category: 'fondos',
     price: '$16.990',
     description: 'Carne salteada al wok, con cebolla, tomate, papas fritas, sillao y toque criollo.',
-    image: '/src/assets/images/lomo_saltado_1787257544053.jpg',
+    image: '/images/lomo_saltado_1787257544053.jpg',
   },
   {
     id: 'fon8',
@@ -173,7 +173,7 @@ export const menuData: MenuItem[] = [
     category: 'fondos',
     price: '$18.990',
     description: 'Filete de pescado a la plancha con salsa de mariscos, con arroz blanco.',
-    image: '/src/assets/images/pescado_macho_1787257498158.jpg',
+    image: '/images/pescado_macho_1787257498158.jpg',
   },
   {
     id: 'fon9',
@@ -181,7 +181,7 @@ export const menuData: MenuItem[] = [
     category: 'fondos',
     price: '$14.990',
     description: 'Arroz chaufa con mariscos, sillao, ostión y jengibre.',
-    image: '/src/assets/images/arroz_chaufa_1787257592974.jpg',
+    image: '/images/arroz_chaufa_1787257592974.jpg',
   },
 
   // VEG & SANGUCHES
@@ -191,7 +191,7 @@ export const menuData: MenuItem[] = [
     category: 'sanguches',
     price: '$9.990',
     description: 'Champiñones en leche de tigre vegetariana, choclo, camote y chalaquita.',
-    image: '/src/assets/images/ceviche_clasico_1787257563207.jpg',
+    image: '/images/ceviche_clasico_1787257563207.jpg',
   },
   {
     id: 'veg2',
@@ -199,7 +199,7 @@ export const menuData: MenuItem[] = [
     category: 'sanguches',
     price: '$8.990',
     description: 'Lechuga, tomate, palta, choclo peruano.',
-    image: '/src/assets/images/ensalada_mixta_1787257764707.jpg',
+    image: '/images/ensalada_mixta_1787257764707.jpg',
   },
   {
     id: 'san1',
@@ -207,7 +207,7 @@ export const menuData: MenuItem[] = [
     category: 'sanguches',
     price: '$7.990',
     description: 'Marraqueta, churrasco, queso.',
-    image: '/src/assets/images/barro_luco_1787257516068.jpg',
+    image: '/images/barro_luco_1787257516068.jpg',
   },
   {
     id: 'san2',
@@ -215,7 +215,7 @@ export const menuData: MenuItem[] = [
     category: 'sanguches',
     price: '$7.900',
     description: 'Marraqueta, pescado tempura, lechuga, sarza criolla, tártara.',
-    image: '/src/assets/images/pan_con_pescado_1787257623886.jpg',
+    image: '/images/pan_con_pescado_1787257623886.jpg',
   },
   {
     id: 'san3',
@@ -223,7 +223,7 @@ export const menuData: MenuItem[] = [
     category: 'sanguches',
     price: '$8.900',
     description: 'Marraqueta, chicharrón de cerdo, camote frito, sarza criolla.',
-    image: '/src/assets/images/pan_con_pescado_1787257623886.jpg',
+    image: '/images/pan_con_pescado_1787257623886.jpg',
   },
 
   // POSTRES
@@ -233,7 +233,7 @@ export const menuData: MenuItem[] = [
     category: 'postres',
     price: '$4.500',
     description: 'Manjar blanco de yemas coronado con suave merengue.',
-    image: '/src/assets/images/suspiro_limeno_1787257506864.jpg',
+    image: '/images/suspiro_limeno_1787257506864.jpg',
   },
   {
     id: 'pos2',
@@ -241,7 +241,7 @@ export const menuData: MenuItem[] = [
     category: 'postres',
     price: '$4.500',
     description: 'Masa dulce con crema de limón y merengue tostado.',
-    image: '/src/assets/images/pie_limon_1787257780334.jpg',
+    image: '/images/pie_limon_1787257780334.jpg',
   },
   {
     id: 'pos3',
@@ -249,7 +249,7 @@ export const menuData: MenuItem[] = [
     category: 'postres',
     price: '$4.500',
     description: 'Bizcocho húmedo de chocolate con fudge.',
-    image: '/src/assets/images/pastel_chocolate_1787257793529.jpg',
+    image: '/images/pastel_chocolate_1787257793529.jpg',
   },
   {
     id: 'pos4',
@@ -257,7 +257,7 @@ export const menuData: MenuItem[] = [
     category: 'postres',
     price: '$5.500',
     description: 'Suave flan peruano bañado en caramelo.',
-    image: '/src/assets/images/crema_volteada_1787257613434.jpg',
+    image: '/images/crema_volteada_1787257613434.jpg',
   },
 
   // TRAGOS Y BEBIDAS
@@ -267,7 +267,7 @@ export const menuData: MenuItem[] = [
     category: 'tragos',
     price: '$5.800',
     description: 'El clásico pisco sour peruano en tamaño catedral.',
-    image: '/src/assets/images/pisco_sour_1787257603165.jpg',
+    image: '/images/pisco_sour_1787257603165.jpg',
   },
   {
     id: 'tr2',
@@ -275,7 +275,7 @@ export const menuData: MenuItem[] = [
     category: 'tragos',
     price: '$5.500',
     description: 'Refrescante cóctel con Ramazzotti, espumante y agua gasificada.',
-    image: '/src/assets/images/ramazzotti_spritz_1787257807921.jpg',
+    image: '/images/ramazzotti_spritz_1787257807921.jpg',
   },
   {
     id: 'tr3',
@@ -283,7 +283,7 @@ export const menuData: MenuItem[] = [
     category: 'tragos',
     price: '$5.500',
     description: 'Ron, limón, menta fresca, azúcar y soda.',
-    image: '/src/assets/images/mojito_clasico_1787257820339.jpg',
+    image: '/images/mojito_clasico_1787257820339.jpg',
   },
   {
     id: 'tr4',
@@ -291,7 +291,7 @@ export const menuData: MenuItem[] = [
     category: 'tragos',
     price: '$4.000',
     description: 'Cóctel sin alcohol: Piña, Coco y Frutilla.',
-    image: '/src/assets/images/mocktail_crema_tropical_1787257836628.jpg',
+    image: '/images/mocktail_crema_tropical_1787257836628.jpg',
   },
   {
     id: 'tr5',
@@ -299,7 +299,7 @@ export const menuData: MenuItem[] = [
     category: 'tragos',
     price: '$4.000',
     description: 'Limonada natural batida con menta fresca y jengibre.',
-    image: '/src/assets/images/limonada_menta_jengibre_1787257849694.jpg',
+    image: '/images/limonada_menta_jengibre_1787257849694.jpg',
   },
   {
     id: 'tr6',
@@ -307,6 +307,6 @@ export const menuData: MenuItem[] = [
     category: 'tragos',
     price: '$2.800',
     description: 'Vino tinto o blanco seleccionado por nuestro sommelier.',
-    image: '/src/assets/images/copa_vino_1787257863037.jpg',
+    image: '/images/copa_vino_1787257863037.jpg',
   }
 ];

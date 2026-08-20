@@ -57,7 +57,7 @@ export default function Home() {
           {/* Image */}
           <div className="relative aspect-[4/3] overflow-hidden group border-4 border-sandi-navy">
             <img 
-              src="/src/assets/images/paila_marina_1787257535425.jpg" 
+              src="/images/paila_marina_1787257535425.jpg" 
               alt="Ambiente del restaurante" 
               className="w-full h-full object-cover filter contrast-110 saturate-100 group-hover:scale-105 transition-transform duration-700" 
             />
@@ -164,7 +164,7 @@ export default function Home() {
 
           <div className="relative aspect-square md:aspect-[4/3] lg:aspect-square overflow-hidden border-4 border-sandi-coral order-1 lg:order-2">
             <img 
-              src="/src/assets/images/pisco_sour_1787257603165.jpg" 
+              src="/images/pisco_sour_1787257603165.jpg" 
               alt="Coctelería" 
               className="w-full h-full object-cover filter contrast-125 saturate-110" 
             />
@@ -197,25 +197,25 @@ export default function Home() {
           
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             <a href="https://www.instagram.com/marcallao_restaurante/" target="_blank" rel="noopener noreferrer" className="relative aspect-square overflow-hidden border-2 border-transparent hover:border-sandi-navy group transition-colors">
-              <img src="/src/assets/images/ceviche_clasico_1787257563207.jpg" alt="Plato" className="w-full h-full object-cover filter contrast-110 group-hover:scale-110 transition-transform duration-500" />
+              <img src="/images/ceviche_clasico_1787257563207.jpg" alt="Plato" className="w-full h-full object-cover filter contrast-110 group-hover:scale-110 transition-transform duration-500" />
               <div className="absolute inset-0 bg-sandi-navy/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                 <Instagram className="text-white" size={40} />
               </div>
             </a>
             <a href="https://www.instagram.com/marcallao_restaurante/" target="_blank" rel="noopener noreferrer" className="relative aspect-square overflow-hidden border-2 border-transparent hover:border-sandi-navy group transition-colors">
-              <img src="/src/assets/images/pastel_chocolate_1787257793529.jpg" alt="Ambiente" className="w-full h-full object-cover filter contrast-110 group-hover:scale-110 transition-transform duration-500" />
+              <img src="/images/pastel_chocolate_1787257793529.jpg" alt="Ambiente" className="w-full h-full object-cover filter contrast-110 group-hover:scale-110 transition-transform duration-500" />
               <div className="absolute inset-0 bg-sandi-navy/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                 <Instagram className="text-white" size={40} />
               </div>
             </a>
             <a href="https://www.instagram.com/marcallao_restaurante/" target="_blank" rel="noopener noreferrer" className="relative aspect-square overflow-hidden border-2 border-transparent hover:border-sandi-navy group transition-colors">
-              <img src="/src/assets/images/machas_parmesana_1787257459489.jpg" alt="Mar" className="w-full h-full object-cover filter contrast-110 group-hover:scale-110 transition-transform duration-500" />
+              <img src="/images/machas_parmesana_1787257459489.jpg" alt="Mar" className="w-full h-full object-cover filter contrast-110 group-hover:scale-110 transition-transform duration-500" />
               <div className="absolute inset-0 bg-sandi-navy/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                 <Instagram className="text-white" size={40} />
               </div>
             </a>
             <a href="https://www.instagram.com/marcallao_restaurante/" target="_blank" rel="noopener noreferrer" className="relative aspect-square overflow-hidden border-2 border-transparent hover:border-sandi-navy group transition-colors">
-              <img src="/src/assets/images/ramazzotti_spritz_1787257807921.jpg" alt="Tragos" className="w-full h-full object-cover filter contrast-110 group-hover:scale-110 transition-transform duration-500" />
+              <img src="/images/ramazzotti_spritz_1787257807921.jpg" alt="Tragos" className="w-full h-full object-cover filter contrast-110 group-hover:scale-110 transition-transform duration-500" />
               <div className="absolute inset-0 bg-sandi-navy/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                 <Instagram className="text-white" size={40} />
               </div>
