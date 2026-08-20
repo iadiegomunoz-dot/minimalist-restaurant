@@ -1,0 +1,6 @@
+{
+  "name": "Minimalist Restaurant",
+  "description": "A purely informative, minimalist restaurant website with a dark theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

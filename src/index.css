@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Titan+One&family=Manrope:wght@400;600&family=Rye&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-serif: "Oswald", impact, sans-serif;
+  --font-display: "Titan One", cursive;
+  --font-brand: "Rye", serif;
+  
+  --color-sandi-cream: #F7F3E8;
+  --color-sandi-navy: #194C80;
+  --color-sandi-coral: #F25C3B;
+  --color-sandi-navy-light: #526f8d;
+}
+
+body {
+  background-color: var(--color-sandi-cream);
+  color: var(--color-sandi-navy);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
