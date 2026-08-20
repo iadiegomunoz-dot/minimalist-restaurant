@@ -61,7 +61,7 @@ export default function Layout() {
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 className="text-sandi-navy hover:text-sandi-coral transition"
               >
-                {isMobileMenuOpen ? <X size={32} /> : <Menu size={32} />}
+                {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
               </button>
             </div>
           </div>
