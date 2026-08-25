@@ -98,6 +98,12 @@ export default function Menu() {
                   <p className="font-sans text-sandi-navy-light text-sm leading-relaxed font-medium opacity-90 line-clamp-2">
                     {item.description}
                   </p>
+
+                  {/* Ver plato link */}
+                  <div className="mt-3 flex items-center gap-2 text-sandi-coral font-sans font-bold text-xs tracking-widest uppercase group-hover:gap-3 transition-all">
+                    <span>Ver plato</span>
+                    <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
+                  </div>
                 </div>
               </Link>
             ))}

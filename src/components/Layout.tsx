@@ -70,23 +70,23 @@ export default function Layout() {
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
           <div className="md:hidden bg-sandi-cream border-t border-sandi-navy/10 absolute w-full left-0 shadow-xl">
-            <div className="px-6 pt-6 pb-8 flex flex-col space-y-6">
+            <div className="px-5 pt-4 pb-6 flex flex-col space-y-4">
               {navLinks.map((link) => (
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`text-2xl font-serif tracking-widest uppercase ${
+                  className={`text-base font-bold tracking-widest uppercase ${
                     location.pathname === link.path ? 'text-sandi-coral' : 'text-sandi-navy'
                   }`}
                 >
                   {link.name}
                 </Link>
               ))}
-              <div className="pt-6 border-t border-sandi-navy/10 flex flex-col gap-4">
-                <a href="https://wa.me/56975495257?text=Hola%2C%20quisiera%20hacer%20una%20reserva%20en%20Mar%20Callao." target="_blank" rel="noopener noreferrer" className="w-full bg-sandi-navy text-white px-6 py-4 text-lg font-bold tracking-widest uppercase">
+              <div className="pt-4 border-t border-sandi-navy/10 flex flex-col gap-3">
+                <a href="https://wa.me/56975495257?text=Hola%2C%20quisiera%20hacer%20una%20reserva%20en%20Mar%20Callao." target="_blank" rel="noopener noreferrer" className="w-full bg-sandi-navy text-white px-5 py-3 text-sm font-bold tracking-widest uppercase text-center">
                   Reservas
                 </a>
-                <a href="https://mar-callao.getjusto.com/reservas/RCKuQhsgW6DRNJuR8?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAafihgO24S8ddJOdGfZTcYXlR5ZGHOLgku8TgIR_ZR2yopdHIKNGZ29ikyHmNQ_aem_DUyIdJ4YLr5NoI1d1PhQtw" target="_blank" rel="noopener noreferrer" className="w-full bg-sandi-coral text-white px-6 py-4 text-lg font-bold tracking-widest uppercase">
+                <a href="https://mar-callao.getjusto.com/reservas/RCKuQhsgW6DRNJuR8?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAafihgO24S8ddJOdGfZTcYXlR5ZGHOLgku8TgIR_ZR2yopdHIKNGZ29ikyHmNQ_aem_DUyIdJ4YLr5NoI1d1PhQtw" target="_blank" rel="noopener noreferrer" className="w-full bg-sandi-coral text-white px-5 py-3 text-sm font-bold tracking-widest uppercase text-center">
                   Pedir Delivery
                 </a>
               </div>
