@@ -1,5 +1,5 @@
 import { Link, Outlet, useLocation } from 'react-router-dom';
-import { Menu, X, Instagram, Anchor, ArrowUpRight } from 'lucide-react';
+import { X, Instagram, Anchor, ArrowUpRight } from 'lucide-react';
 import { useState, useEffect } from 'react';
 
 export default function Layout() {
@@ -8,6 +8,7 @@ export default function Layout() {
 
   useEffect(() => {
     setIsMobileMenuOpen(false);
+    window.scrollTo(0, 0);
   }, [location.pathname]);
 
   const navLinks = [
@@ -20,14 +21,14 @@ export default function Layout() {
     <div className="min-h-screen flex flex-col font-sans selection:bg-sandi-coral selection:text-white relative">
       {/* Navigation */}
       <nav className="sticky top-0 w-full z-50 bg-sandi-cream shadow-sm">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="flex items-center justify-between h-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between h-16 md:h-20">
             {/* Logo */}
             <Link to="/" className="flex flex-col items-center justify-center group">
-              <span className="font-brand text-2xl md:text-3xl leading-none tracking-normal text-sandi-navy group-hover:text-sandi-coral transition-colors flex items-center gap-2">
-                <span className="text-sandi-coral mt-1 text-xl md:text-2xl">*</span> MAR <span className="text-sandi-coral mt-1 text-xl md:text-2xl">*</span>
+              <span className="font-brand text-lg sm:text-2xl md:text-3xl leading-none tracking-normal text-sandi-navy group-hover:text-sandi-coral transition-colors flex items-center gap-1 sm:gap-2">
+                <span className="text-sandi-coral mt-0.5 sm:mt-1 text-sm sm:text-xl md:text-2xl">*</span> MAR <span className="text-sandi-coral mt-0.5 sm:mt-1 text-sm sm:text-xl md:text-2xl">*</span>
               </span>
-              <span className="font-brand text-3xl md:text-4xl leading-none text-sandi-navy mt-1 group-hover:text-sandi-coral transition-colors">
+              <span className="font-brand text-xl sm:text-3xl md:text-4xl leading-none text-sandi-navy mt-0.5 sm:mt-1 group-hover:text-sandi-coral transition-colors">
                 CALLAO
               </span>
             </Link>
@@ -55,13 +56,16 @@ export default function Layout() {
               </div>
             </div>
 
-            {/* Mobile Nav Toggle */}
-            <div className="md:hidden">
+            {/* Mobile Nav: Reservar + Hamburger */}
+            <div className="flex md:hidden items-center gap-3">
+              <a href="https://wa.me/56975495257?text=Hola%2C%20quisiera%20hacer%20una%20reserva%20en%20Mar%20Callao." target="_blank" rel="noopener noreferrer" className="bg-sandi-navy text-white px-4 py-2 text-xs font-bold tracking-widest uppercase">
+                Reservar
+              </a>
               <button
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                className="text-sandi-navy hover:text-sandi-coral transition"
+                className="text-sandi-navy hover:text-sandi-coral transition p-2"
               >
-                {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+                {isMobileMenuOpen ? <X size={20} /> : <span className="flex flex-col gap-[4px]"><span className="block w-5 h-[2px] bg-sandi-navy"></span><span className="block w-5 h-[2px] bg-sandi-navy"></span><span className="block w-5 h-[2px] bg-sandi-navy"></span></span>}
               </button>
             </div>
           </div>
@@ -70,23 +74,23 @@ export default function Layout() {
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
           <div className="md:hidden bg-sandi-cream border-t border-sandi-navy/10 absolute w-full left-0 shadow-xl">
-            <div className="px-5 pt-4 pb-6 flex flex-col space-y-4">
+            <div className="px-4 pt-3 pb-5 flex flex-col space-y-3">
               {navLinks.map((link) => (
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`text-base font-bold tracking-widest uppercase ${
+                  className={`text-sm font-bold tracking-widest uppercase ${
                     location.pathname === link.path ? 'text-sandi-coral' : 'text-sandi-navy'
                   }`}
                 >
                   {link.name}
                 </Link>
               ))}
-              <div className="pt-4 border-t border-sandi-navy/10 flex flex-col gap-3">
-                <a href="https://wa.me/56975495257?text=Hola%2C%20quisiera%20hacer%20una%20reserva%20en%20Mar%20Callao." target="_blank" rel="noopener noreferrer" className="w-full bg-sandi-navy text-white px-5 py-3 text-sm font-bold tracking-widest uppercase text-center">
+              <div className="pt-3 border-t border-sandi-navy/10 flex flex-col gap-2.5">
+                <a href="https://wa.me/56975495257?text=Hola%2C%20quisiera%20hacer%20una%20reserva%20en%20Mar%20Callao." target="_blank" rel="noopener noreferrer" className="w-full bg-sandi-navy text-white px-4 py-2.5 text-xs font-bold tracking-widest uppercase text-center">
                   Reservas
                 </a>
-                <a href="https://mar-callao.getjusto.com/reservas/RCKuQhsgW6DRNJuR8?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAafihgO24S8ddJOdGfZTcYXlR5ZGHOLgku8TgIR_ZR2yopdHIKNGZ29ikyHmNQ_aem_DUyIdJ4YLr5NoI1d1PhQtw" target="_blank" rel="noopener noreferrer" className="w-full bg-sandi-coral text-white px-5 py-3 text-sm font-bold tracking-widest uppercase text-center">
+                <a href="https://mar-callao.getjusto.com/reservas/RCKuQhsgW6DRNJuR8?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAafihgO24S8ddJOdGfZTcYXlR5ZGHOLgku8TgIR_ZR2yopdHIKNGZ29ikyHmNQ_aem_DUyIdJ4YLr5NoI1d1PhQtw" target="_blank" rel="noopener noreferrer" className="w-full bg-sandi-coral text-white px-4 py-2.5 text-xs font-bold tracking-widest uppercase text-center">
                   Pedir Delivery
                 </a>
               </div>
